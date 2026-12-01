@@ -486,3 +486,12 @@ img {
   margin-top: 0.75rem;
   text-decoration: none;
 }
+
+.imagen-centrada {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+}
