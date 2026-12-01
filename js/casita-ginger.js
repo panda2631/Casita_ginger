@@ -191,6 +191,24 @@ document.addEventListener("DOMContentLoaded", () => {
         document.body.appendChild(overlay);
     }
 
+    function crearBotonVolverArriba() {
+        if (document.getElementById("btn-volver-arriba")) return;
+
+        const btnSubir = document.createElement("button");
+        btnSubir.type = "button";
+        btnSubir.id = "btn-volver-arriba";
+        btnSubir.className = "btn-volver-arriba";
+        btnSubir.setAttribute("aria-label", "Volver al inicio");
+        btnSubir.title = "Volver al inicio";
+        btnSubir.textContent = "↑";
+
+        btnSubir.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        document.body.appendChild(btnSubir);
+    }
+
     function renderizarCarrito() {
         const btnFlotante = document.getElementById("btn-carrito-flotante");
         const listaItems = document.getElementById("lista-items-carrito");
@@ -241,6 +259,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     crearInterfazCarrito();
     renderizarCarrito();
+    crearBotonVolverArriba();
 
     document.querySelectorAll(".btn-agregar-carrito").forEach((btn) => {
         btn.addEventListener("click", () => {

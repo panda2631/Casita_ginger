@@ -495,3 +495,27 @@ img {
   margin-left: auto;
   margin-right: auto;
 }
+
+.btn-volver-arriba {
+  position: fixed;
+  right: 155px;
+  bottom: 20px;
+  z-index: 1040;
+  width: 46px;
+  height: 46px;
+  background-color: #9e261b;
+  color: #fff8f0;
+  border: 2px solid #f7d99c;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(158, 38, 27, 0.35);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-volver-arriba:hover {
+  background-color: #7d1b12;
+  transform: translateY(-2px);
+}
