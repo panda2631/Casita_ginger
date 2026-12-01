@@ -1,0 +1,62 @@
+/* ==========================================================================
+   fonts.css — Tipografías de La Casita de Ginger
+   ========================================================================== */
+
+@font-face {
+  font-family: "Linearicons-Free";
+  src: url("../fonts/Linearicons-Free.eot?w7185d");
+  src:
+    url("../fonts/Linearicons-Free.eot?w7185d#iefix") format("embedded-opentype"),
+    url("../fonts/Linearicons-Free.woff2?w7185d") format("woff2"),
+    url("../fonts/Linearicons-Free.woff?w7185d") format("woff"),
+    url("../fonts/Linearicons-Free.ttf?w7185d") format("truetype"),
+    url("../fonts/Linearicons-Free.svg?w7185d#Linearicons-Free") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #3b2416;
+}
+
+h1, h2, h3, .menu-navegacion a, .btn, label {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+#header-principal em {
+  font-style: italic;
+  color: #ffe3b3;
+}
+
+.tarjeta-contenido h2 {
+  color: #8b261d;
+  border-bottom: 2px solid #f0d7b5;
+  padding-bottom: 0.4rem;
+}
+
+.tarjeta-contenido h3 {
+  color: #5c3317;
+}
+
+.bloque-producto .card-title {
+  color: #8b261d;
+}
+
+.precio-lista {
+  font-weight: bold;
+  color: #2f6b3c;
+}
+
+.testimonio-card p {
+  font-style: italic;
+}
+
+.texto-estimado {
+  font-size: 0.88rem;
+  color: #2f6b3c;
+  font-weight: bold;
+}

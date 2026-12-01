@@ -1,0 +1,488 @@
+/* ==========================================================================
+   plugins.css — Base Bootstrap 4.1.3 + Estilos de La Casita de Ginger + Carrito
+   ========================================================================== */
+
+/* 1. Reset / Reboot Bootstrap 4.1.3 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: sans-serif;
+  line-height: 1.15;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  background-color: #fdf7ef;
+  color: #3b2416;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+/* 2. Grid y componentes de Bootstrap 4.1.3 */
+.container {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 576px) {
+  .container { max-width: 540px; }
+}
+@media (min-width: 768px) {
+  .container { max-width: 720px; }
+}
+@media (min-width: 992px) {
+  .container { max-width: 960px; }
+}
+@media (min-width: 1200px) {
+  .container { max-width: 1140px; }
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.col-12, .col-sm-6, .col-md-6, .col-lg-4 {
+  position: relative;
+  width: 100%;
+  min-height: 1px;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.col-12 { flex: 0 0 100%; max-width: 100%; }
+
+@media (min-width: 576px) {
+  .col-sm-6 { flex: 0 0 50%; max-width: 50%; }
+}
+
+@media (min-width: 768px) {
+  .col-md-6 { flex: 0 0 50%; max-width: 50%; }
+  .navbar-expand-md {
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+  }
+  .navbar-expand-md .navbar-nav {
+    flex-direction: row;
+  }
+  .navbar-expand-md .navbar-toggler {
+    display: none;
+  }
+  .navbar-expand-md .navbar-collapse {
+    display: flex !important;
+    flex-basis: auto;
+  }
+}
+
+@media (min-width: 992px) {
+  .col-lg-4 { flex: 0 0 33.333333%; max-width: 33.333333%; }
+}
+
+.navbar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: column;
+  padding-left: 0;
+  margin-bottom: 0;
+  list-style: none;
+}
+
+.nav-link {
+  display: block;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-toggler {
+  padding: 0.25rem 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1;
+  background-color: rgba(255, 248, 240, 0.15);
+  border: 1px solid rgba(255, 248, 240, 0.35);
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.navbar-toggler-icon {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  vertical-align: middle;
+  background: no-repeat center center;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255, 248, 240, 0.9)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.collapse:not(.show) {
+  display: none;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 0.25rem;
+}
+
+.card-body {
+  flex: 1 1 auto;
+  padding: 1.25rem;
+}
+
+.card-title { margin-bottom: 0.75rem; }
+.card-text:last-child { margin-bottom: 0; }
+
+.btn {
+  display: inline-block;
+  font-weight: 400;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  user-select: none;
+  border: 1px solid transparent;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+}
+
+.btn-block {
+  display: block;
+  width: 100%;
+}
+
+.btn-group {
+  position: relative;
+  display: inline-flex;
+  vertical-align: middle;
+}
+
+.form-group { margin-bottom: 1rem; }
+
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #495057;
+  background-color: #fff;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+}
+
+.form-text { display: block; margin-top: 0.25rem; }
+.img-fluid { max-width: 100%; height: auto; }
+.d-block { display: block !important; }
+.d-flex { display: flex !important; }
+.flex-column { flex-direction: column !important; }
+.flex-wrap { flex-wrap: wrap !important; }
+.justify-content-center { justify-content: center !important; }
+.text-center { text-align: center !important; }
+.text-white { color: #fff !important; }
+.text-muted { color: #6c757d !important; }
+.rounded { border-radius: 0.25rem !important; }
+.rounded-circle { border-radius: 50% !important; }
+.shadow-sm { box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important; }
+.h-100 { height: 100% !important; }
+.w-100 { width: 100% !important; }
+.mt-auto { margin-top: auto !important; }
+.mx-auto { margin-left: auto !important; margin-right: auto !important; }
+.mx-1 { margin-left: 0.25rem !important; margin-right: 0.25rem !important; }
+.mr-2 { margin-right: 0.5rem !important; }
+.mb-0 { margin-bottom: 0 !important; }
+.mb-1 { margin-bottom: 0.25rem !important; }
+.mb-2 { margin-bottom: 0.5rem !important; }
+.mb-3 { margin-bottom: 1rem !important; }
+.mb-4 { margin-bottom: 1.5rem !important; }
+.mt-3 { margin-top: 1rem !important; }
+.mt-4 { margin-top: 1.5rem !important; }
+.my-3 { margin-top: 1rem !important; margin-bottom: 1rem !important; }
+.my-4 { margin-top: 1.5rem !important; margin-bottom: 1.5rem !important; }
+.p-0 { padding: 0 !important; }
+.p-3 { padding: 1rem !important; }
+.p-4 { padding: 1.5rem !important; }
+.py-4 { padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; }
+
+/* 3. Estilos temáticos de La Casita de Ginger */
+#header-principal {
+  background: linear-gradient(135deg, #7a1c16 0%, #a3291e 55%, #245932 100%);
+}
+
+#logo-sitio {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border: 3px solid #f7d99c;
+  background-color: #fff;
+}
+
+.menu-navegacion a {
+  background-color: rgba(255, 248, 240, 0.16);
+  color: #fff8f0 !important;
+  border-radius: 999px;
+  padding: 0.4rem 1rem !important;
+  border: 1px solid rgba(255, 248, 240, 0.35);
+}
+
+.menu-navegacion a:hover {
+  background-color: #f7d99c;
+  color: #4a1712 !important;
+}
+
+.tarjeta-contenido {
+  border: 1px solid #ecd8bc;
+  border-radius: 14px;
+}
+
+.testimonio-card {
+  background-color: #fffaf2;
+  border-left: 4px solid #c43b2b;
+}
+
+.bloque-producto {
+  background-color: #fffdf9;
+  border: 1px solid #ead4b7;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bloque-producto:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(92, 51, 23, 0.1);
+}
+
+.item-catalogo.oculto {
+  display: none;
+}
+
+.boton-enviar {
+  background-color: #9e261b;
+  color: #fff;
+  border-color: #9e261b;
+  font-weight: bold;
+}
+
+.boton-enviar:hover {
+  background-color: #7d1b12;
+  border-color: #7d1b12;
+  color: #fff;
+}
+
+.filtro-btn {
+  background-color: #f6e7d2;
+  color: #5c3317;
+  border-color: #e2c7a3;
+}
+
+.filtro-btn.active,
+.filtro-btn.active:hover {
+  background-color: #245932;
+  border-color: #245932;
+  color: #fff;
+}
+
+.formulario-estilo {
+  background-color: #fffaf2;
+  border: 1px solid #ead4b7;
+}
+
+.formulario-estilo label {
+  display: block;
+  font-weight: bold;
+  color: #4d2912;
+  margin-bottom: 0.35rem;
+}
+
+.formulario-estilo input,
+.formulario-estilo select,
+.formulario-estilo textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #d4b895;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #3b2416;
+}
+
+.mapa-iframe {
+  border: 1px solid #dfc5a5;
+  border-radius: 10px;
+}
+
+#resumen-pedido {
+  display: none;
+}
+
+#resumen-pedido.activo {
+  display: block;
+}
+
+#footer-principal {
+  background-color: #3b2416;
+  color: #fff8f0;
+}
+
+#footer-principal a {
+  color: #f7d99c;
+}
+
+/* 4. Carrito flotante, modal y confirmación (JS) */
+.btn-carrito-flotante {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1040;
+  background-color: #245932;
+  color: #fff8f0;
+  border: 2px solid #f7d99c;
+  border-radius: 999px;
+  padding: 0.7rem 1.25rem;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(36, 89, 50, 0.35);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-carrito-flotante:hover {
+  background-color: #1b4426;
+  transform: translateY(-2px);
+}
+
+.modal-carrito-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1060;
+  background-color: rgba(28, 15, 8, 0.65);
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.modal-carrito-overlay.abierto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-carrito-caja {
+  width: 100%;
+  max-width: 540px;
+  background-color: #fffdf9;
+  border: 1px solid #ead4b7;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-carrito-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid #ecd8bc;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.modal-carrito-header h3 {
+  margin: 0;
+  color: #8b261d;
+  font-size: 1.2rem;
+}
+
+.btn-cerrar-modal {
+  background: #f6e7d2;
+  color: #4d2912;
+  border: 1px solid #d4b895;
+  border-radius: 8px;
+  width: 34px;
+  height: 34px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-cerrar-modal:hover {
+  background: #9e261b;
+  color: #fff;
+}
+
+.item-carrito-fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px dashed #e5cfb1;
+}
+
+.controles-cantidad {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.btn-cant {
+  background-color: #f6e7d2;
+  color: #4d2912;
+  border: 1px solid #d4b895;
+  border-radius: 6px;
+  min-width: 28px;
+  height: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-cant:hover {
+  background-color: #8b261d;
+  color: #fff;
+}
+
+.confirmacion-wsp {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #f1f8f3;
+  border: 1px solid #8fc19d;
+  border-left: 4px solid #245932;
+  border-radius: 8px;
+  color: #1f3d27;
+}
+
+.enlace-wsp-confirmacion {
+  display: inline-block;
+  margin-top: 0.75rem;
+  text-decoration: none;
+}
